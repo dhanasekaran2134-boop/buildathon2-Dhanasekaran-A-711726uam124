@@ -43,7 +43,12 @@ def add():
 def about():
     return render_template("about.html")
 
-
+@app.route("/projects")
+def projects():
+    return render_template("projects.html")
+@app.route("/contact")
+def contact():
+    return render_template("contact.html")
 # TODO: add your own routes here, for example:
 # @app.route("/stats")
 # def stats():
